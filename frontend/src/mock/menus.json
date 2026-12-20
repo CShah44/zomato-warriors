@@ -1,0 +1,1533 @@
+{
+ "k_annapurna": {
+  "kitchenId": "k_annapurna",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Dal Tadka",
+     "Jeera Rice",
+     "4 Roti",
+     "Aloo Gobi"
+    ],
+    "dinner": [
+     "Rajma",
+     "Rice",
+     "3 Roti",
+     "Salad"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Chole",
+     "Rice",
+     "4 Roti",
+     "Raita"
+    ],
+    "dinner": [
+     "Paneer Bhurji",
+     "3 Roti",
+     "Dal Fry"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Kadhi Pakora",
+     "Rice",
+     "4 Roti"
+    ],
+    "dinner": [
+     "Mix Veg",
+     "Dal",
+     "3 Roti",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Lauki Sabzi",
+     "Dal",
+     "4 Roti",
+     "Rice"
+    ],
+    "dinner": [
+     "Matar Paneer",
+     "3 Roti",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Rajma",
+     "Rice",
+     "4 Roti",
+     "Salad"
+    ],
+    "dinner": [
+     "Veg Pulao",
+     "Raita",
+     "Papad"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Chole Bhature",
+     "Lassi"
+    ],
+    "dinner": [
+     "Dal Makhani",
+     "Naan",
+     "Jeera Rice"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Veg Thali",
+     "Sweet"
+    ],
+    "dinner": [
+     "Khichdi",
+     "Papad",
+     "Pickle"
+    ]
+   }
+  ]
+ },
+ "k_amma": {
+  "kitchenId": "k_amma",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Sambar Rice",
+     "Curd Rice",
+     "Poriyal"
+    ],
+    "dinner": [
+     "Idli x4",
+     "Sambar",
+     "Chutney"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Lemon Rice",
+     "Rasam",
+     "Papad"
+    ],
+    "dinner": [
+     "Dosa x2",
+     "Sambar",
+     "Chutney"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Bisi Bele Bath",
+     "Raita"
+    ],
+    "dinner": [
+     "Chapati x3",
+     "Kurma"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Meals (Rice, Sambar, Rasam, Curd)"
+    ],
+    "dinner": [
+     "Pongal",
+     "Vada",
+     "Chutney"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Tomato Rice",
+     "Curd Rice",
+     "Pickle"
+    ],
+    "dinner": [
+     "Uttapam x2",
+     "Chutney"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Veg Biryani",
+     "Raita"
+    ],
+    "dinner": [
+     "Parotta x2",
+     "Veg Kurma"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Full Meals",
+     "Payasam"
+    ],
+    "dinner": [
+     "Dosa x2",
+     "Sambar"
+    ]
+   }
+  ]
+ },
+ "k_sharma": {
+  "kitchenId": "k_sharma",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Dal Tadka",
+     "Jeera Rice",
+     "4 Roti",
+     "Aloo Gobi"
+    ],
+    "dinner": [
+     "Rajma",
+     "Rice",
+     "3 Roti",
+     "Salad"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Chole",
+     "Rice",
+     "4 Roti",
+     "Raita"
+    ],
+    "dinner": [
+     "Paneer Bhurji",
+     "3 Roti",
+     "Dal Fry"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Kadhi Pakora",
+     "Rice",
+     "4 Roti"
+    ],
+    "dinner": [
+     "Mix Veg",
+     "Dal",
+     "3 Roti",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Lauki Sabzi",
+     "Dal",
+     "4 Roti",
+     "Rice"
+    ],
+    "dinner": [
+     "Matar Paneer",
+     "3 Roti",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Rajma",
+     "Rice",
+     "4 Roti",
+     "Salad"
+    ],
+    "dinner": [
+     "Veg Pulao",
+     "Raita",
+     "Papad"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Chole Bhature",
+     "Lassi"
+    ],
+    "dinner": [
+     "Dal Makhani",
+     "Naan",
+     "Jeera Rice"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Veg Thali",
+     "Sweet"
+    ],
+    "dinner": [
+     "Khichdi",
+     "Papad",
+     "Pickle"
+    ]
+   }
+  ]
+ },
+ "k_hostel": {
+  "kitchenId": "k_hostel",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Dal",
+     "Rice",
+     "3 Roti",
+     "Sabzi"
+    ],
+    "dinner": [
+     "Dal",
+     "Rice",
+     "3 Roti",
+     "Sabzi"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Rajma",
+     "Rice",
+     "3 Roti"
+    ],
+    "dinner": [
+     "Aloo Matar",
+     "3 Roti",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Sambar",
+     "Rice",
+     "3 Roti",
+     "Sabzi"
+    ],
+    "dinner": [
+     "Egg Curry / Paneer",
+     "3 Roti",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Chole",
+     "Rice",
+     "3 Roti"
+    ],
+    "dinner": [
+     "Mix Dal",
+     "Rice",
+     "3 Roti"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Kadhi",
+     "Rice",
+     "3 Roti"
+    ],
+    "dinner": [
+     "Veg Fried Rice",
+     "Manchurian"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Pav Bhaji",
+     "Rice"
+    ],
+    "dinner": [
+     "Chicken Curry / Paneer",
+     "Rice",
+     "3 Roti"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Poori Sabzi",
+     "Halwa"
+    ],
+    "dinner": [
+     "Dal Khichdi",
+     "Papad"
+    ]
+   }
+  ]
+ },
+ "k_green": {
+  "kitchenId": "k_green",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Dal",
+     "Rice",
+     "3 Roti",
+     "Sabzi"
+    ],
+    "dinner": [
+     "Dal",
+     "Rice",
+     "3 Roti",
+     "Sabzi"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Rajma",
+     "Rice",
+     "3 Roti"
+    ],
+    "dinner": [
+     "Aloo Matar",
+     "3 Roti",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Sambar",
+     "Rice",
+     "3 Roti",
+     "Sabzi"
+    ],
+    "dinner": [
+     "Egg Curry / Paneer",
+     "3 Roti",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Chole",
+     "Rice",
+     "3 Roti"
+    ],
+    "dinner": [
+     "Mix Dal",
+     "Rice",
+     "3 Roti"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Kadhi",
+     "Rice",
+     "3 Roti"
+    ],
+    "dinner": [
+     "Veg Fried Rice",
+     "Manchurian"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Pav Bhaji",
+     "Rice"
+    ],
+    "dinner": [
+     "Chicken Curry / Paneer",
+     "Rice",
+     "3 Roti"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Poori Sabzi",
+     "Halwa"
+    ],
+    "dinner": [
+     "Dal Khichdi",
+     "Papad"
+    ]
+   }
+  ]
+ },
+ "k_royal": {
+  "kitchenId": "k_royal",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Paneer Butter Masala",
+     "Dal Makhani",
+     "Naan x2",
+     "Pulao"
+    ],
+    "dinner": [
+     "Veg Biryani",
+     "Raita",
+     "Gulab Jamun"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Chicken Curry",
+     "Jeera Rice",
+     "Roti x2"
+    ],
+    "dinner": [
+     "Kadai Paneer",
+     "Naan x2",
+     "Dal"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Veg Kolhapuri",
+     "Dal Tadka",
+     "Roti x3",
+     "Rice"
+    ],
+    "dinner": [
+     "Egg Biryani",
+     "Raita"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Butter Chicken",
+     "Naan x2",
+     "Rice"
+    ],
+    "dinner": [
+     "Malai Kofta",
+     "Naan x2",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Chole",
+     "Kulcha x2",
+     "Rice"
+    ],
+    "dinner": [
+     "Hyderabadi Veg Biryani",
+     "Mirchi Salan"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Special Thali",
+     "Sweet"
+    ],
+    "dinner": [
+     "Chicken Biryani",
+     "Raita"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Sunday Feast Thali",
+     "Dessert"
+    ],
+    "dinner": [
+     "Paneer Tikka",
+     "Naan",
+     "Dal"
+    ]
+   }
+  ]
+ },
+ "k_spice": {
+  "kitchenId": "k_spice",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Paneer Butter Masala",
+     "Dal Makhani",
+     "Naan x2",
+     "Pulao"
+    ],
+    "dinner": [
+     "Veg Biryani",
+     "Raita",
+     "Gulab Jamun"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Chicken Curry",
+     "Jeera Rice",
+     "Roti x2"
+    ],
+    "dinner": [
+     "Kadai Paneer",
+     "Naan x2",
+     "Dal"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Veg Kolhapuri",
+     "Dal Tadka",
+     "Roti x3",
+     "Rice"
+    ],
+    "dinner": [
+     "Egg Biryani",
+     "Raita"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Butter Chicken",
+     "Naan x2",
+     "Rice"
+    ],
+    "dinner": [
+     "Malai Kofta",
+     "Naan x2",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Chole",
+     "Kulcha x2",
+     "Rice"
+    ],
+    "dinner": [
+     "Hyderabadi Veg Biryani",
+     "Mirchi Salan"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Special Thali",
+     "Sweet"
+    ],
+    "dinner": [
+     "Chicken Biryani",
+     "Raita"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Sunday Feast Thali",
+     "Dessert"
+    ],
+    "dinner": [
+     "Paneer Tikka",
+     "Naan",
+     "Dal"
+    ]
+   }
+  ]
+ },
+ "k_punjabi": {
+  "kitchenId": "k_punjabi",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Dal Tadka",
+     "Jeera Rice",
+     "4 Roti",
+     "Aloo Gobi"
+    ],
+    "dinner": [
+     "Rajma",
+     "Rice",
+     "3 Roti",
+     "Salad"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Chole",
+     "Rice",
+     "4 Roti",
+     "Raita"
+    ],
+    "dinner": [
+     "Paneer Bhurji",
+     "3 Roti",
+     "Dal Fry"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Kadhi Pakora",
+     "Rice",
+     "4 Roti"
+    ],
+    "dinner": [
+     "Mix Veg",
+     "Dal",
+     "3 Roti",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Lauki Sabzi",
+     "Dal",
+     "4 Roti",
+     "Rice"
+    ],
+    "dinner": [
+     "Matar Paneer",
+     "3 Roti",
+     "Rice"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Rajma",
+     "Rice",
+     "4 Roti",
+     "Salad"
+    ],
+    "dinner": [
+     "Veg Pulao",
+     "Raita",
+     "Papad"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Chole Bhature",
+     "Lassi"
+    ],
+    "dinner": [
+     "Dal Makhani",
+     "Naan",
+     "Jeera Rice"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Veg Thali",
+     "Sweet"
+    ],
+    "dinner": [
+     "Khichdi",
+     "Papad",
+     "Pickle"
+    ]
+   }
+  ]
+ },
+ "sw_696232": {
+  "kitchenId": "sw_696232",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Sarson Ka Saag & Makke Ki Roti Meal (Serves 1)",
+     "Sarson Ka Saag",
+     "Makke Ki Roti (3 pcs)"
+    ],
+    "dinner": [
+     "Sarson Ka Saag",
+     "Makke Ki Roti (3 pcs)",
+     "Gajar Ka Halwa"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Gajar Ka Halwa",
+     "Gajar Matar",
+     "Tomato Dhaniya Shorbha"
+    ],
+    "dinner": [
+     "Gajar Matar",
+     "Tomato Dhaniya Shorbha",
+     "All in One Khichdi Thali"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "All in One Khichdi Thali",
+     "Plain Moong Dal Khichdi",
+     "Achari Khichdi"
+    ],
+    "dinner": [
+     "Plain Moong Dal Khichdi",
+     "Achari Khichdi",
+     "Masala Tadka Khichdi"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Masala Tadka Khichdi",
+     "Sarson Ka Saag & Makke Ki Roti Meal (Serves 1)",
+     "Gajar Ka Halwa"
+    ],
+    "dinner": [
+     "Sarson Ka Saag & Makke Ki Roti Meal (Serves 1)",
+     "Gajar Ka Halwa",
+     "Sarson Ka Saag & Makke Ki Roti Meal (Serves 1)"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Sarson Ka Saag & Makke Ki Roti Meal (Serves 1)",
+     "Sarson Ka Saag",
+     "Makke Ki Roti (3 pcs)"
+    ],
+    "dinner": [
+     "Sarson Ka Saag",
+     "Makke Ki Roti (3 pcs)",
+     "Gajar Ka Halwa"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Gajar Ka Halwa",
+     "Gajar Matar",
+     "Tomato Dhaniya Shorbha"
+    ],
+    "dinner": [
+     "Gajar Matar",
+     "Tomato Dhaniya Shorbha",
+     "All in One Khichdi Thali"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "All in One Khichdi Thali",
+     "Plain Moong Dal Khichdi",
+     "Achari Khichdi"
+    ],
+    "dinner": [
+     "Plain Moong Dal Khichdi",
+     "Achari Khichdi",
+     "Masala Tadka Khichdi"
+    ]
+   }
+  ]
+ },
+ "sw_132622": {
+  "kitchenId": "sw_132622",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Kadhai Paneer + 3 Chapati",
+     "Bhindi Fry+ 5 Butter Roti+salad + Lasan Chutney",
+     "Sev Tamatar Ki Sabji + 5 Roti Salad And Lasun Chutney"
+    ],
+    "dinner": [
+     "Bhindi Fry+ 5 Butter Roti+salad + Lasan Chutney",
+     "Sev Tamatar Ki Sabji + 5 Roti Salad And Lasun Chutney",
+     "Paneer Butter Masala+ 5 Butter Roti+salad + Lasan Chutney"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Paneer Butter Masala+ 5 Butter Roti+salad + Lasan Chutney",
+     "Aloo Gobi+ 5 Butter Roti+salad + Lasan Chutney",
+     "Bhindi Fry With 3 Butter Roti"
+    ],
+    "dinner": [
+     "Aloo Gobi+ 5 Butter Roti+salad + Lasan Chutney",
+     "Bhindi Fry With 3 Butter Roti",
+     "Palak Paneer With 3 Butter Roti"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Palak Paneer With 3 Butter Roti",
+     "Matar Paneer+5 Butter Roti+salad+lasan Chutney",
+     "Palak Paneer + 5 Butter Roti+salad + Lasan Chutney"
+    ],
+    "dinner": [
+     "Matar Paneer+5 Butter Roti+salad+lasan Chutney",
+     "Palak Paneer + 5 Butter Roti+salad + Lasan Chutney",
+     "3 Pcs Butter Paratha + Aloo Bhurjiya + Lahsun Chutney + Salad"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "3 Pcs Butter Paratha + Aloo Bhurjiya + Lahsun Chutney + Salad",
+     "Choti Thali",
+     "North Indian Thali"
+    ],
+    "dinner": [
+     "Choti Thali",
+     "North Indian Thali",
+     "Kadhai Paneer + 3 Chapati"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Kadhai Paneer + 3 Chapati",
+     "Bhindi Fry+ 5 Butter Roti+salad + Lasan Chutney",
+     "Sev Tamatar Ki Sabji + 5 Roti Salad And Lasun Chutney"
+    ],
+    "dinner": [
+     "Bhindi Fry+ 5 Butter Roti+salad + Lasan Chutney",
+     "Sev Tamatar Ki Sabji + 5 Roti Salad And Lasun Chutney",
+     "Paneer Butter Masala+ 5 Butter Roti+salad + Lasan Chutney"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Paneer Butter Masala+ 5 Butter Roti+salad + Lasan Chutney",
+     "Aloo Gobi+ 5 Butter Roti+salad + Lasan Chutney",
+     "Bhindi Fry With 3 Butter Roti"
+    ],
+    "dinner": [
+     "Aloo Gobi+ 5 Butter Roti+salad + Lasan Chutney",
+     "Bhindi Fry With 3 Butter Roti",
+     "Palak Paneer With 3 Butter Roti"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Palak Paneer With 3 Butter Roti",
+     "Matar Paneer+5 Butter Roti+salad+lasan Chutney",
+     "Palak Paneer + 5 Butter Roti+salad + Lasan Chutney"
+    ],
+    "dinner": [
+     "Matar Paneer+5 Butter Roti+salad+lasan Chutney",
+     "Palak Paneer + 5 Butter Roti+salad + Lasan Chutney",
+     "3 Pcs Butter Paratha + Aloo Bhurjiya + Lahsun Chutney + Salad"
+    ]
+   }
+  ]
+ },
+ "sw_1385444": {
+  "kitchenId": "sw_1385444",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Dal Makhani Punjabi Thali",
+     "Paneer Butter Masala Veg Thali",
+     "Butter Chicken Punjabi Thali"
+    ],
+    "dinner": [
+     "Paneer Butter Masala Veg Thali",
+     "Butter Chicken Punjabi Thali",
+     "Homestyle Chicken Curry Thali"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Homestyle Chicken Curry Thali",
+     "Kadhai Chicken Thali",
+     "Makhani Chicken Thali Meal + Masala Chaas"
+    ],
+    "dinner": [
+     "Kadhai Chicken Thali",
+     "Makhani Chicken Thali Meal + Masala Chaas",
+     "Dilli Wale Rajma Chawal Bowl"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Dilli Wale Rajma Chawal Bowl",
+     "Chicken Tikka Masala Rice Bowl",
+     "Egg Dum Biryani Thali"
+    ],
+    "dinner": [
+     "Chicken Tikka Masala Rice Bowl",
+     "Egg Dum Biryani Thali",
+     "Chicken Tangdi Dum Biryani Thali"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Chicken Tangdi Dum Biryani Thali",
+     "Any 2 All-In-1 Meals @ 189 each",
+     "Any 2 Mini Meals @ 149 each"
+    ],
+    "dinner": [
+     "Any 2 All-In-1 Meals @ 189 each",
+     "Any 2 Mini Meals @ 149 each",
+     "Dal Makhani Punjabi Thali"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Dal Makhani Punjabi Thali",
+     "Paneer Butter Masala Veg Thali",
+     "Butter Chicken Punjabi Thali"
+    ],
+    "dinner": [
+     "Paneer Butter Masala Veg Thali",
+     "Butter Chicken Punjabi Thali",
+     "Homestyle Chicken Curry Thali"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Homestyle Chicken Curry Thali",
+     "Kadhai Chicken Thali",
+     "Makhani Chicken Thali Meal + Masala Chaas"
+    ],
+    "dinner": [
+     "Kadhai Chicken Thali",
+     "Makhani Chicken Thali Meal + Masala Chaas",
+     "Dilli Wale Rajma Chawal Bowl"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Dilli Wale Rajma Chawal Bowl",
+     "Chicken Tikka Masala Rice Bowl",
+     "Egg Dum Biryani Thali"
+    ],
+    "dinner": [
+     "Chicken Tikka Masala Rice Bowl",
+     "Egg Dum Biryani Thali",
+     "Chicken Tangdi Dum Biryani Thali"
+    ]
+   }
+  ]
+ },
+ "sw_334172": {
+  "kitchenId": "sw_334172",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Palak Paneer With Butter Roti (3 Pcs)",
+     "Paneer Butter Masala With Butter Roti (3 Pcs)",
+     "Mattar Paneer With Butter Roti (3 Pcs)"
+    ],
+    "dinner": [
+     "Paneer Butter Masala With Butter Roti (3 Pcs)",
+     "Mattar Paneer With Butter Roti (3 Pcs)",
+     "Kaju Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Kaju Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Palak Paneer, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Rajma Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney"
+    ],
+    "dinner": [
+     "Palak Paneer, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Rajma Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Aloo Gobi Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Aloo Gobi Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Ghee Paratha (3 Pcs) With Paneer Bhuji, Salad & Lahsun Chutney",
+     "Dal Tadka, Butter Roti (5 Pcs), Salad & Lahsun Chutney"
+    ],
+    "dinner": [
+     "Ghee Paratha (3 Pcs) With Paneer Bhuji, Salad & Lahsun Chutney",
+     "Dal Tadka, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Paneer Butter Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Paneer Butter Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Thali 4",
+     "Thali 6"
+    ],
+    "dinner": [
+     "Thali 4",
+     "Thali 6",
+     "Palak Paneer With Butter Roti (3 Pcs)"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Palak Paneer With Butter Roti (3 Pcs)",
+     "Paneer Butter Masala With Butter Roti (3 Pcs)",
+     "Mattar Paneer With Butter Roti (3 Pcs)"
+    ],
+    "dinner": [
+     "Paneer Butter Masala With Butter Roti (3 Pcs)",
+     "Mattar Paneer With Butter Roti (3 Pcs)",
+     "Kaju Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Kaju Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Palak Paneer, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Rajma Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney"
+    ],
+    "dinner": [
+     "Palak Paneer, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Rajma Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Aloo Gobi Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Aloo Gobi Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Ghee Paratha (3 Pcs) With Paneer Bhuji, Salad & Lahsun Chutney",
+     "Dal Tadka, Butter Roti (5 Pcs), Salad & Lahsun Chutney"
+    ],
+    "dinner": [
+     "Ghee Paratha (3 Pcs) With Paneer Bhuji, Salad & Lahsun Chutney",
+     "Dal Tadka, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+     "Paneer Butter Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney"
+    ]
+   }
+  ]
+ },
+ "sw_955693": {
+  "kitchenId": "sw_955693",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Chicken Curry With Laccha Paratha (2)",
+     "Chicken Liver Masala With Laccha Paratha (2)",
+     "Chicken Cutlet"
+    ],
+    "dinner": [
+     "Chicken Liver Masala With Laccha Paratha (2)",
+     "Chicken Cutlet",
+     "Laccha Paratha (3 Pc)"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Laccha Paratha (3 Pc)",
+     "Veg Cutlet",
+     "Summer Special Aam Panna (raw Mango Drink)"
+    ],
+    "dinner": [
+     "Veg Cutlet",
+     "Summer Special Aam Panna (raw Mango Drink)",
+     "Paneer Curry Thali With Roti, Rice & Sweet"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Paneer Curry Thali With Roti, Rice & Sweet",
+     "Veg Thali With Roti, Rice & Sweet",
+     "Egg Bhurji Thali With Roti, Rice & Sweet"
+    ],
+    "dinner": [
+     "Veg Thali With Roti, Rice & Sweet",
+     "Egg Bhurji Thali With Roti, Rice & Sweet",
+     "Chicken Curry Thali With Roti, Rice & Sweet"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Chicken Curry Thali With Roti, Rice & Sweet",
+     "Egg Gravy Thali With Roti, Rice & Sweet",
+     "Chana Masala Thali With Roti, Rice & Sweet"
+    ],
+    "dinner": [
+     "Egg Gravy Thali With Roti, Rice & Sweet",
+     "Chana Masala Thali With Roti, Rice & Sweet",
+     "Chicken Curry With Laccha Paratha (2)"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Chicken Curry With Laccha Paratha (2)",
+     "Chicken Liver Masala With Laccha Paratha (2)",
+     "Chicken Cutlet"
+    ],
+    "dinner": [
+     "Chicken Liver Masala With Laccha Paratha (2)",
+     "Chicken Cutlet",
+     "Laccha Paratha (3 Pc)"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Laccha Paratha (3 Pc)",
+     "Veg Cutlet",
+     "Summer Special Aam Panna (raw Mango Drink)"
+    ],
+    "dinner": [
+     "Veg Cutlet",
+     "Summer Special Aam Panna (raw Mango Drink)",
+     "Paneer Curry Thali With Roti, Rice & Sweet"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Paneer Curry Thali With Roti, Rice & Sweet",
+     "Veg Thali With Roti, Rice & Sweet",
+     "Egg Bhurji Thali With Roti, Rice & Sweet"
+    ],
+    "dinner": [
+     "Veg Thali With Roti, Rice & Sweet",
+     "Egg Bhurji Thali With Roti, Rice & Sweet",
+     "Chicken Curry Thali With Roti, Rice & Sweet"
+    ]
+   }
+  ]
+ },
+ "sw_264240": {
+  "kitchenId": "sw_264240",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "K-Drama Chicken",
+     "Famous Orange Chicken",
+     "Chicken Char Sui Wings"
+    ],
+    "dinner": [
+     "Famous Orange Chicken",
+     "Chicken Char Sui Wings",
+     "K-Drama Potato"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "K-Drama Potato",
+     "Mushroom Pepper Chilli",
+     "Paneer In Truffle Hot Sauce"
+    ],
+    "dinner": [
+     "Mushroom Pepper Chilli",
+     "Paneer In Truffle Hot Sauce",
+     "Chicken Hot Basil Sauce with Fried Rice"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Chicken Hot Basil Sauce with Fried Rice",
+     "Chicken In Black Beans Sauce With Fried Rice",
+     "Chicken Hot Basil Sauce with Udon Noodles"
+    ],
+    "dinner": [
+     "Chicken In Black Beans Sauce With Fried Rice",
+     "Chicken Hot Basil Sauce with Udon Noodles",
+     "Chicken Hot Basil Sauce with Soba Noodles"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Chicken Hot Basil Sauce with Soba Noodles",
+     "Chicken In Black Beans Sauce With Udon Noodles",
+     "Chicken In Black Beans Sauce With Soba Noodles"
+    ],
+    "dinner": [
+     "Chicken In Black Beans Sauce With Udon Noodles",
+     "Chicken In Black Beans Sauce With Soba Noodles",
+     "K-Drama Chicken"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "K-Drama Chicken",
+     "Famous Orange Chicken",
+     "Chicken Char Sui Wings"
+    ],
+    "dinner": [
+     "Famous Orange Chicken",
+     "Chicken Char Sui Wings",
+     "K-Drama Potato"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "K-Drama Potato",
+     "Mushroom Pepper Chilli",
+     "Paneer In Truffle Hot Sauce"
+    ],
+    "dinner": [
+     "Mushroom Pepper Chilli",
+     "Paneer In Truffle Hot Sauce",
+     "Chicken Hot Basil Sauce with Fried Rice"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Chicken Hot Basil Sauce with Fried Rice",
+     "Chicken In Black Beans Sauce With Fried Rice",
+     "Chicken Hot Basil Sauce with Udon Noodles"
+    ],
+    "dinner": [
+     "Chicken In Black Beans Sauce With Fried Rice",
+     "Chicken Hot Basil Sauce with Udon Noodles",
+     "Chicken Hot Basil Sauce with Soba Noodles"
+    ]
+   }
+  ]
+ },
+ "sw_557071": {
+  "kitchenId": "sw_557071",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Pao Bhaji",
+     "Chole Bhature (2 Pcs)",
+     "Amritsari Aloo Pyaaz Kulcha (2 Pcs)"
+    ],
+    "dinner": [
+     "Chole Bhature (2 Pcs)",
+     "Amritsari Aloo Pyaaz Kulcha (2 Pcs)",
+     "Amritsari Paneer Kulcha (2 Pcs)"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Amritsari Paneer Kulcha (2 Pcs)",
+     "Aloo Pyaaz Parantha (2 Pcs) with Curd & Pickle",
+     "Bhalla Papdi Chaat"
+    ],
+    "dinner": [
+     "Aloo Pyaaz Parantha (2 Pcs) with Curd & Pickle",
+     "Bhalla Papdi Chaat",
+     "Karari Papdi Chaat"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Karari Papdi Chaat",
+     "Dahi Bhalla",
+     "Raj Kachori"
+    ],
+    "dinner": [
+     "Dahi Bhalla",
+     "Raj Kachori",
+     "Samosa Dahi Chaat"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Samosa Dahi Chaat",
+     "Chole Bhature (2 Pcs)",
+     "Amritsari Aloo Pyaaz Kulcha (2 Pcs)"
+    ],
+    "dinner": [
+     "Chole Bhature (2 Pcs)",
+     "Amritsari Aloo Pyaaz Kulcha (2 Pcs)",
+     "Pao Bhaji"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Pao Bhaji",
+     "Chole Bhature (2 Pcs)",
+     "Amritsari Aloo Pyaaz Kulcha (2 Pcs)"
+    ],
+    "dinner": [
+     "Chole Bhature (2 Pcs)",
+     "Amritsari Aloo Pyaaz Kulcha (2 Pcs)",
+     "Amritsari Paneer Kulcha (2 Pcs)"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Amritsari Paneer Kulcha (2 Pcs)",
+     "Aloo Pyaaz Parantha (2 Pcs) with Curd & Pickle",
+     "Bhalla Papdi Chaat"
+    ],
+    "dinner": [
+     "Aloo Pyaaz Parantha (2 Pcs) with Curd & Pickle",
+     "Bhalla Papdi Chaat",
+     "Karari Papdi Chaat"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Karari Papdi Chaat",
+     "Dahi Bhalla",
+     "Raj Kachori"
+    ],
+    "dinner": [
+     "Dahi Bhalla",
+     "Raj Kachori",
+     "Samosa Dahi Chaat"
+    ]
+   }
+  ]
+ },
+ "sw_484939": {
+  "kitchenId": "sw_484939",
+  "days": [
+   {
+    "day": "Mon",
+    "lunch": [
+     "Kadai Paneer & Dal Makhani Combo",
+     "Vegetable Korma & Dal Tadka Combo",
+     "Melagu Chicken Curry & Rice Combo"
+    ],
+    "dinner": [
+     "Vegetable Korma & Dal Tadka Combo",
+     "Melagu Chicken Curry & Rice Combo",
+     "Butter Chicken and Tikka Combo"
+    ]
+   },
+   {
+    "day": "Tue",
+    "lunch": [
+     "Butter Chicken and Tikka Combo",
+     "North Indian Veg Thali",
+     "North Indian Chicken Thali"
+    ],
+    "dinner": [
+     "North Indian Veg Thali",
+     "North Indian Chicken Thali",
+     "Paneer Tikka"
+    ]
+   },
+   {
+    "day": "Wed",
+    "lunch": [
+     "Paneer Tikka",
+     "Bharwa Peshawri Mushrooms",
+     "Charcoal Chicken Tikka"
+    ],
+    "dinner": [
+     "Bharwa Peshawri Mushrooms",
+     "Charcoal Chicken Tikka",
+     "Saffroni Chicken Malai Kebab"
+    ]
+   },
+   {
+    "day": "Thu",
+    "lunch": [
+     "Saffroni Chicken Malai Kebab",
+     "Kadai Paneer & Dal Makhani Combo",
+     "Butter Chicken and Tikka Combo"
+    ],
+    "dinner": [
+     "Kadai Paneer & Dal Makhani Combo",
+     "Butter Chicken and Tikka Combo",
+     "Kadai Paneer & Dal Makhani Combo"
+    ]
+   },
+   {
+    "day": "Fri",
+    "lunch": [
+     "Kadai Paneer & Dal Makhani Combo",
+     "Vegetable Korma & Dal Tadka Combo",
+     "Melagu Chicken Curry & Rice Combo"
+    ],
+    "dinner": [
+     "Vegetable Korma & Dal Tadka Combo",
+     "Melagu Chicken Curry & Rice Combo",
+     "Butter Chicken and Tikka Combo"
+    ]
+   },
+   {
+    "day": "Sat",
+    "lunch": [
+     "Butter Chicken and Tikka Combo",
+     "North Indian Veg Thali",
+     "North Indian Chicken Thali"
+    ],
+    "dinner": [
+     "North Indian Veg Thali",
+     "North Indian Chicken Thali",
+     "Paneer Tikka"
+    ]
+   },
+   {
+    "day": "Sun",
+    "lunch": [
+     "Paneer Tikka",
+     "Bharwa Peshawri Mushrooms",
+     "Charcoal Chicken Tikka"
+    ],
+    "dinner": [
+     "Bharwa Peshawri Mushrooms",
+     "Charcoal Chicken Tikka",
+     "Saffroni Chicken Malai Kebab"
+    ]
+   }
+  ]
+ }
+}

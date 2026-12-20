@@ -1,0 +1,38 @@
+[
+ {
+  "id": "plan_5_lunch",
+  "daysPerWeek": 5,
+  "meals": "lunch",
+  "pricePerMonth": 2400
+ },
+ {
+  "id": "plan_5_dinner",
+  "daysPerWeek": 5,
+  "meals": "dinner",
+  "pricePerMonth": 2400
+ },
+ {
+  "id": "plan_5_both",
+  "daysPerWeek": 5,
+  "meals": "both",
+  "pricePerMonth": 4500
+ },
+ {
+  "id": "plan_7_lunch",
+  "daysPerWeek": 7,
+  "meals": "lunch",
+  "pricePerMonth": 3300
+ },
+ {
+  "id": "plan_7_dinner",
+  "daysPerWeek": 7,
+  "meals": "dinner",
+  "pricePerMonth": 3300
+ },
+ {
+  "id": "plan_7_both",
+  "daysPerWeek": 7,
+  "meals": "both",
+  "pricePerMonth": 6200
+ }
+]

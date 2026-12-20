@@ -1,0 +1,182 @@
+[
+ {
+  "id": "k_annapurna",
+  "name": "Annapurna Tiffin Centre",
+  "type": "tiffin",
+  "distanceKm": 0.6,
+  "rating": 4.4,
+  "pricePerMeal": 70,
+  "source": "seed"
+ },
+ {
+  "id": "k_amma",
+  "name": "Amma's Home Tiffin",
+  "type": "tiffin",
+  "distanceKm": 0.9,
+  "rating": 4.6,
+  "pricePerMeal": 80,
+  "source": "seed"
+ },
+ {
+  "id": "k_sharma",
+  "name": "Sharma Ji Ka Dabba",
+  "type": "tiffin",
+  "distanceKm": 1.2,
+  "rating": 4.1,
+  "pricePerMeal": 65,
+  "source": "seed"
+ },
+ {
+  "id": "k_hostel",
+  "name": "Campus Boys Hostel Mess",
+  "type": "mess",
+  "distanceKm": 0.2,
+  "rating": 3.6,
+  "pricePerMeal": 55,
+  "source": "seed"
+ },
+ {
+  "id": "k_green",
+  "name": "Green Leaf Veg Mess",
+  "type": "mess",
+  "distanceKm": 0.5,
+  "rating": 4.2,
+  "pricePerMeal": 60,
+  "source": "seed"
+ },
+ {
+  "id": "k_royal",
+  "name": "Royal Caterers",
+  "type": "caterer",
+  "distanceKm": 2.1,
+  "rating": 4.3,
+  "pricePerMeal": 110,
+  "source": "seed"
+ },
+ {
+  "id": "k_spice",
+  "name": "Spice Route Caterers",
+  "type": "caterer",
+  "distanceKm": 2.8,
+  "rating": 4,
+  "pricePerMeal": 95,
+  "source": "seed"
+ },
+ {
+  "id": "k_punjabi",
+  "name": "Punjabi Rasoi Tiffins",
+  "type": "tiffin",
+  "distanceKm": 1.5,
+  "rating": 4.3,
+  "pricePerMeal": 85,
+  "source": "seed"
+ },
+ {
+  "id": "sw_696232",
+  "name": "ITC Aashirvaad Soul Creations",
+  "type": "restaurant",
+  "distanceKm": 3,
+  "rating": 4.5,
+  "pricePerMeal": 250,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_132622",
+  "name": "Marwadi chaat & Tiffin Services (Jodhpur wala)",
+  "type": "restaurant",
+  "distanceKm": 2.8,
+  "rating": 4,
+  "pricePerMeal": 150,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_1385444",
+  "name": "BOX8 - Desi Meals",
+  "type": "restaurant",
+  "distanceKm": 1.8,
+  "rating": 4.6,
+  "pricePerMeal": 100,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_334172",
+  "name": "Rajasthani Dhaba",
+  "type": "restaurant",
+  "distanceKm": 2.8,
+  "rating": 4,
+  "pricePerMeal": 100,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_955693",
+  "name": "The Meal Plate",
+  "type": "restaurant",
+  "distanceKm": 4.5,
+  "rating": 4.3,
+  "pricePerMeal": 125,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_264240",
+  "name": "Wow! China",
+  "type": "restaurant",
+  "distanceKm": 1.5,
+  "rating": 3.8,
+  "pricePerMeal": 150,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_557071",
+  "name": "Street Foods by Punjab Grill",
+  "type": "restaurant",
+  "distanceKm": 5,
+  "rating": 3.9,
+  "pricePerMeal": 200,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_484939",
+  "name": "SALT - Indian Restaurant",
+  "type": "restaurant",
+  "distanceKm": 0.3,
+  "rating": 4.3,
+  "pricePerMeal": 500,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_48556",
+  "name": "Imperial Restaurant Since 1954",
+  "type": "restaurant",
+  "distanceKm": 2.1,
+  "rating": 4.3,
+  "pricePerMeal": 200,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_196047",
+  "name": "New Taj Darbar",
+  "type": "restaurant",
+  "distanceKm": 2.7,
+  "rating": 3.3,
+  "pricePerMeal": 150,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_869710",
+  "name": "Haldiram's Restaurant",
+  "type": "restaurant",
+  "distanceKm": 3.7,
+  "rating": 3.9,
+  "pricePerMeal": 150,
+  "source": "swiggy_mcp"
+ },
+ {
+  "id": "sw_312660",
+  "name": "Samosa Party",
+  "type": "restaurant",
+  "distanceKm": 2.5,
+  "rating": 4.2,
+  "pricePerMeal": 75,
+  "source": "swiggy_mcp"
+ }
+]
