@@ -1,0 +1,19 @@
+{
+  "name": "mealpass-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MealPass backend API (Express) with optional Swiggy MCP integration",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.js",
+    "swiggy:login": "node scripts/swiggy-login.js",
+    "swiggy:sync": "node scripts/swiggy-sync.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

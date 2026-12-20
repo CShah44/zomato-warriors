@@ -1,0 +1,719 @@
+{
+  "syncedAt": "2026-12-20T17:46:13.762Z",
+  "kitchens": [
+    {
+      "id": "sw_696232",
+      "swiggyId": "696232",
+      "name": "ITC Aashirvaad Soul Creations",
+      "type": "restaurant",
+      "distanceKm": 3,
+      "rating": 4.5,
+      "pricePerMeal": 250,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_132622",
+      "swiggyId": "132622",
+      "name": "Marwadi chaat & Tiffin Services (Jodhpur wala)",
+      "type": "restaurant",
+      "distanceKm": 2.8,
+      "rating": 4,
+      "pricePerMeal": 150,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_1385444",
+      "swiggyId": "1385444",
+      "name": "BOX8 - Desi Meals",
+      "type": "restaurant",
+      "distanceKm": 1.8,
+      "rating": 4.6,
+      "pricePerMeal": 100,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_334172",
+      "swiggyId": "334172",
+      "name": "Rajasthani Dhaba",
+      "type": "restaurant",
+      "distanceKm": 2.8,
+      "rating": 4,
+      "pricePerMeal": 100,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_955693",
+      "swiggyId": "955693",
+      "name": "The Meal Plate",
+      "type": "restaurant",
+      "distanceKm": 4.5,
+      "rating": 4.3,
+      "pricePerMeal": 125,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_264240",
+      "swiggyId": "264240",
+      "name": "Wow! China",
+      "type": "restaurant",
+      "distanceKm": 1.5,
+      "rating": 3.8,
+      "pricePerMeal": 150,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_557071",
+      "swiggyId": "557071",
+      "name": "Street Foods by Punjab Grill",
+      "type": "restaurant",
+      "distanceKm": 5,
+      "rating": 3.9,
+      "pricePerMeal": 200,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_484939",
+      "swiggyId": "484939",
+      "name": "SALT - Indian Restaurant",
+      "type": "restaurant",
+      "distanceKm": 0.3,
+      "rating": 4.3,
+      "pricePerMeal": 500,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_48556",
+      "swiggyId": "48556",
+      "name": "Imperial Restaurant Since 1954",
+      "type": "restaurant",
+      "distanceKm": 2.1,
+      "rating": 4.3,
+      "pricePerMeal": 200,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_196047",
+      "swiggyId": "196047",
+      "name": "New Taj Darbar",
+      "type": "restaurant",
+      "distanceKm": 2.7,
+      "rating": 3.3,
+      "pricePerMeal": 150,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_869710",
+      "swiggyId": "869710",
+      "name": "Haldiram's Restaurant (Ad)",
+      "type": "restaurant",
+      "distanceKm": 3.7,
+      "rating": 3.9,
+      "pricePerMeal": 150,
+      "source": "swiggy_mcp"
+    },
+    {
+      "id": "sw_312660",
+      "swiggyId": "312660",
+      "name": "Samosa Party (Ad)",
+      "type": "restaurant",
+      "distanceKm": 2.5,
+      "rating": 4.2,
+      "pricePerMeal": 75,
+      "source": "swiggy_mcp"
+    }
+  ],
+  "menus": {
+    "sw_696232": [
+      {
+        "id": "157458794",
+        "name": "Sarson Ka Saag & Makke Ki Roti Meal (Serves 1)",
+        "price": 397,
+        "inStock": true
+      },
+      {
+        "id": "157458795",
+        "name": "Sarson Ka Saag",
+        "price": 297,
+        "inStock": true
+      },
+      {
+        "id": "157458796",
+        "name": "Makke Ki Roti (3 pcs)",
+        "price": 107,
+        "inStock": true
+      },
+      {
+        "id": "187724032",
+        "name": "Gajar Ka Halwa",
+        "price": 467,
+        "inStock": true
+      },
+      {
+        "id": "216569885",
+        "name": "Gajar Matar",
+        "price": 227,
+        "inStock": true
+      },
+      {
+        "id": "215053435",
+        "name": "Tomato Dhaniya Shorbha",
+        "price": 197,
+        "inStock": true
+      },
+      {
+        "id": "167745851",
+        "name": "All in One Khichdi Thali",
+        "price": 347,
+        "inStock": true
+      },
+      {
+        "id": "113855071",
+        "name": "Plain Moong Dal Khichdi",
+        "price": 227,
+        "inStock": true
+      },
+      {
+        "id": "113855070",
+        "name": "Achari Khichdi",
+        "price": 277,
+        "inStock": true
+      },
+      {
+        "id": "113855068",
+        "name": "Masala Tadka Khichdi",
+        "price": 277,
+        "inStock": true
+      },
+      {
+        "id": "157458794",
+        "name": "Sarson Ka Saag & Makke Ki Roti Meal (Serves 1)",
+        "price": 397,
+        "inStock": true
+      },
+      {
+        "id": "187724032",
+        "name": "Gajar Ka Halwa",
+        "price": 467,
+        "inStock": true
+      }
+    ],
+    "sw_132622": [
+      {
+        "id": "82946666",
+        "name": "Kadhai Paneer + 3 Chapati",
+        "price": 249,
+        "inStock": true
+      },
+      {
+        "id": "59560746",
+        "name": "Bhindi Fry+ 5 Butter Roti+salad + Lasan Chutney",
+        "price": 294,
+        "inStock": true
+      },
+      {
+        "id": "107124714",
+        "name": "Sev Tamatar Ki Sabji + 5 Roti Salad And Lasun Chutney",
+        "price": 299,
+        "inStock": true
+      },
+      {
+        "id": "59560745",
+        "name": "Paneer Butter Masala+ 5 Butter Roti+salad + Lasan Chutney",
+        "price": 320,
+        "inStock": true
+      },
+      {
+        "id": "59560765",
+        "name": "Aloo Gobi+ 5 Butter Roti+salad + Lasan Chutney",
+        "price": 299,
+        "inStock": true
+      },
+      {
+        "id": "54662531",
+        "name": "Bhindi Fry With 3 Butter Roti",
+        "price": 230,
+        "inStock": true
+      },
+      {
+        "id": "71823975",
+        "name": "Palak Paneer With 3 Butter Roti",
+        "price": 249,
+        "inStock": true
+      },
+      {
+        "id": "130149713",
+        "name": "Matar Paneer+5 Butter Roti+salad+lasan Chutney",
+        "price": 320,
+        "inStock": true
+      },
+      {
+        "id": "59560744",
+        "name": "Palak Paneer + 5 Butter Roti+salad + Lasan Chutney",
+        "price": 320,
+        "inStock": true
+      },
+      {
+        "id": "129393433",
+        "name": "3 Pcs Butter Paratha + Aloo Bhurjiya + Lahsun Chutney + Salad",
+        "price": 339,
+        "inStock": true
+      },
+      {
+        "id": "35191433",
+        "name": "Choti Thali",
+        "price": 250,
+        "inStock": true
+      },
+      {
+        "id": "130054387",
+        "name": "North Indian Thali",
+        "price": 399,
+        "inStock": true
+      }
+    ],
+    "sw_1385444": [
+      {
+        "id": "206933317",
+        "name": "Dal Makhani Punjabi Thali",
+        "price": 299,
+        "inStock": true
+      },
+      {
+        "id": "206933271",
+        "name": "Paneer Butter Masala Veg Thali",
+        "price": 329,
+        "inStock": true
+      },
+      {
+        "id": "206933267",
+        "name": "Butter Chicken Punjabi Thali",
+        "price": 349,
+        "inStock": true
+      },
+      {
+        "id": "206933466",
+        "name": "Homestyle Chicken Curry Thali",
+        "price": 349,
+        "inStock": true
+      },
+      {
+        "id": "206933291",
+        "name": "Kadhai Chicken Thali",
+        "price": 349,
+        "inStock": true
+      },
+      {
+        "id": "206933656",
+        "name": "Makhani Chicken Thali Meal + Masala Chaas",
+        "price": 558,
+        "inStock": true
+      },
+      {
+        "id": "206932772",
+        "name": "Dilli Wale Rajma Chawal Bowl",
+        "price": 249,
+        "inStock": true
+      },
+      {
+        "id": "206932793",
+        "name": "Chicken Tikka Masala Rice Bowl",
+        "price": 319,
+        "inStock": true
+      },
+      {
+        "id": "206933450",
+        "name": "Egg Dum Biryani Thali",
+        "price": 279,
+        "inStock": true
+      },
+      {
+        "id": "206933447",
+        "name": "Chicken Tangdi Dum Biryani Thali",
+        "price": 299,
+        "inStock": true
+      },
+      {
+        "id": "206933742",
+        "name": "Any 2 All-In-1 Meals @ 189 each",
+        "price": 599,
+        "inStock": true
+      },
+      {
+        "id": "206933735",
+        "name": "Any 2 Mini Meals @ 149 each",
+        "price": 499,
+        "inStock": true
+      }
+    ],
+    "sw_334172": [
+      {
+        "id": "71823930",
+        "name": "Palak Paneer With Butter Roti (3 Pcs)",
+        "price": 239,
+        "inStock": true
+      },
+      {
+        "id": "71823935",
+        "name": "Paneer Butter Masala With Butter Roti (3 Pcs)",
+        "price": 239,
+        "inStock": true
+      },
+      {
+        "id": "71823928",
+        "name": "Mattar Paneer With Butter Roti (3 Pcs)",
+        "price": 239,
+        "inStock": true
+      },
+      {
+        "id": "71823927",
+        "name": "Kaju Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+        "price": 344,
+        "inStock": true
+      },
+      {
+        "id": "71823929",
+        "name": "Palak Paneer, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+        "price": 309,
+        "inStock": true
+      },
+      {
+        "id": "71823936",
+        "name": "Rajma Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+        "price": 319,
+        "inStock": true
+      },
+      {
+        "id": "71823916",
+        "name": "Aloo Gobi Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+        "price": 319,
+        "inStock": true
+      },
+      {
+        "id": "71823912",
+        "name": "Ghee Paratha (3 Pcs) With Paneer Bhuji, Salad & Lahsun Chutney",
+        "price": 369,
+        "inStock": true
+      },
+      {
+        "id": "71823924",
+        "name": "Dal Tadka, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+        "price": 319,
+        "inStock": true
+      },
+      {
+        "id": "71823934",
+        "name": "Paneer Butter Masala, Butter Roti (5 Pcs), Salad & Lahsun Chutney",
+        "price": 309,
+        "inStock": true
+      },
+      {
+        "id": "71823901",
+        "name": "Thali 4",
+        "price": 269,
+        "inStock": true
+      },
+      {
+        "id": "71823906",
+        "name": "Thali 6",
+        "price": 339,
+        "inStock": true
+      }
+    ],
+    "sw_955693": [
+      {
+        "id": "198915096",
+        "name": "Chicken Curry With Laccha Paratha (2)",
+        "price": 150,
+        "inStock": true
+      },
+      {
+        "id": "198915097",
+        "name": "Chicken Liver Masala With Laccha Paratha (2)",
+        "price": 150,
+        "inStock": true
+      },
+      {
+        "id": "215416707",
+        "name": "Chicken Cutlet",
+        "price": 100,
+        "inStock": true
+      },
+      {
+        "id": "198915098",
+        "name": "Laccha Paratha (3 Pc)",
+        "price": 90,
+        "inStock": true
+      },
+      {
+        "id": "215416711",
+        "name": "Veg Cutlet",
+        "price": 90,
+        "inStock": true
+      },
+      {
+        "id": "198431333",
+        "name": "Summer Special Aam Panna (raw Mango Drink)",
+        "price": 69,
+        "inStock": true
+      },
+      {
+        "id": "150924455",
+        "name": "Paneer Curry Thali With Roti, Rice & Sweet",
+        "price": 190,
+        "inStock": true
+      },
+      {
+        "id": "150924456",
+        "name": "Veg Thali With Roti, Rice & Sweet",
+        "price": 190,
+        "inStock": true
+      },
+      {
+        "id": "150924452",
+        "name": "Egg Bhurji Thali With Roti, Rice & Sweet",
+        "price": 190,
+        "inStock": true
+      },
+      {
+        "id": "150924451",
+        "name": "Chicken Curry Thali With Roti, Rice & Sweet",
+        "price": 210,
+        "inStock": true
+      },
+      {
+        "id": "150924453",
+        "name": "Egg Gravy Thali With Roti, Rice & Sweet",
+        "price": 185,
+        "inStock": true
+      },
+      {
+        "id": "150924450",
+        "name": "Chana Masala Thali With Roti, Rice & Sweet",
+        "price": 190,
+        "inStock": true
+      }
+    ],
+    "sw_264240": [
+      {
+        "id": "206537080",
+        "name": "K-Drama Chicken",
+        "price": 409,
+        "inStock": true
+      },
+      {
+        "id": "206537091",
+        "name": "Famous Orange Chicken",
+        "price": 489,
+        "inStock": true
+      },
+      {
+        "id": "206537071",
+        "name": "Chicken Char Sui Wings",
+        "price": 515,
+        "inStock": true
+      },
+      {
+        "id": "206537097",
+        "name": "K-Drama Potato",
+        "price": 349,
+        "inStock": true
+      },
+      {
+        "id": "206537103",
+        "name": "Mushroom Pepper Chilli",
+        "price": 429,
+        "inStock": true
+      },
+      {
+        "id": "206537112",
+        "name": "Paneer In Truffle Hot Sauce",
+        "price": 489,
+        "inStock": true
+      },
+      {
+        "id": "206537155",
+        "name": "Chicken Hot Basil Sauce with Fried Rice",
+        "price": 425,
+        "inStock": true
+      },
+      {
+        "id": "206537157",
+        "name": "Chicken In Black Beans Sauce With Fried Rice",
+        "price": 429,
+        "inStock": true
+      },
+      {
+        "id": "206537237",
+        "name": "Chicken Hot Basil Sauce with Udon Noodles",
+        "price": 465,
+        "inStock": true
+      },
+      {
+        "id": "206537243",
+        "name": "Chicken Hot Basil Sauce with Soba Noodles",
+        "price": 465,
+        "inStock": true
+      },
+      {
+        "id": "206537158",
+        "name": "Chicken In Black Beans Sauce With Udon Noodles",
+        "price": 465,
+        "inStock": true
+      },
+      {
+        "id": "206537160",
+        "name": "Chicken In Black Beans Sauce With Soba Noodles",
+        "price": 465,
+        "inStock": true
+      }
+    ],
+    "sw_557071": [
+      {
+        "id": "94252177",
+        "name": "Pao Bhaji",
+        "price": 299,
+        "inStock": true
+      },
+      {
+        "id": "94252178",
+        "name": "Chole Bhature (2 Pcs)",
+        "price": 349,
+        "inStock": true
+      },
+      {
+        "id": "94252179",
+        "name": "Amritsari Aloo Pyaaz Kulcha (2 Pcs)",
+        "price": 349,
+        "inStock": true
+      },
+      {
+        "id": "94252180",
+        "name": "Amritsari Paneer Kulcha (2 Pcs)",
+        "price": 399,
+        "inStock": true
+      },
+      {
+        "id": "181076277",
+        "name": "Aloo Pyaaz Parantha (2 Pcs) with Curd & Pickle",
+        "price": 259,
+        "inStock": true
+      },
+      {
+        "id": "94252185",
+        "name": "Bhalla Papdi Chaat",
+        "price": 199,
+        "inStock": true
+      },
+      {
+        "id": "94252186",
+        "name": "Karari Papdi Chaat",
+        "price": 199,
+        "inStock": true
+      },
+      {
+        "id": "94252184",
+        "name": "Dahi Bhalla",
+        "price": 199,
+        "inStock": true
+      },
+      {
+        "id": "94252190",
+        "name": "Raj Kachori",
+        "price": 229,
+        "inStock": true
+      },
+      {
+        "id": "177790560",
+        "name": "Samosa Dahi Chaat",
+        "price": 189,
+        "inStock": true
+      },
+      {
+        "id": "94252178",
+        "name": "Chole Bhature (2 Pcs)",
+        "price": 349,
+        "inStock": true
+      },
+      {
+        "id": "94252179",
+        "name": "Amritsari Aloo Pyaaz Kulcha (2 Pcs)",
+        "price": 349,
+        "inStock": true
+      }
+    ],
+    "sw_484939": [
+      {
+        "id": "172378798",
+        "name": "Kadai Paneer & Dal Makhani Combo",
+        "price": 365,
+        "inStock": true
+      },
+      {
+        "id": "172378797",
+        "name": "Vegetable Korma & Dal Tadka Combo",
+        "price": 355,
+        "inStock": true
+      },
+      {
+        "id": "172378795",
+        "name": "Melagu Chicken Curry & Rice Combo",
+        "price": 385,
+        "inStock": true
+      },
+      {
+        "id": "172378796",
+        "name": "Butter Chicken and Tikka Combo",
+        "price": 395,
+        "inStock": true
+      },
+      {
+        "id": "84430965",
+        "name": "North Indian Veg Thali",
+        "price": 455,
+        "inStock": true
+      },
+      {
+        "id": "90044908",
+        "name": "North Indian Chicken Thali",
+        "price": 505,
+        "inStock": true
+      },
+      {
+        "id": "156882548",
+        "name": "Paneer Tikka",
+        "price": 555,
+        "inStock": true
+      },
+      {
+        "id": "84431013",
+        "name": "Bharwa Peshawri Mushrooms",
+        "price": 495,
+        "inStock": true
+      },
+      {
+        "id": "157363359",
+        "name": "Charcoal Chicken Tikka",
+        "price": 365,
+        "inStock": true
+      },
+      {
+        "id": "153451661",
+        "name": "Saffroni Chicken Malai Kebab",
+        "price": 635,
+        "inStock": true
+      },
+      {
+        "id": "172378798",
+        "name": "Kadai Paneer & Dal Makhani Combo",
+        "price": 365,
+        "inStock": true
+      },
+      {
+        "id": "172378796",
+        "name": "Butter Chicken and Tikka Combo",
+        "price": 395,
+        "inStock": true
+      }
+    ]
+  }
+}
