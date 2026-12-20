@@ -15,7 +15,7 @@ export function getKitchens() {
   const restaurants = cache?.kitchens?.length ? cache.kitchens : FALLBACK_RESTAURANTS;
   // Strip internal fields so the response matches the contract exactly.
   return [...SEED_KITCHENS, ...restaurants].map(({ id, name, type, distanceKm, rating, pricePerMeal, source }) => (
-    { id, name, type, distanceKm, rating, pricePerMeal, source }
+    { id, name: name.replace(/\s*\(Ad\)\s*$/i, ''), type, distanceKm, rating, pricePerMeal, source }
   ));
 }
 

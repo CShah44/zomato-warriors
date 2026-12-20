@@ -39,6 +39,11 @@ export function createApp() {
   });
 
   // ---- core contract endpoints ----
+  app.get('/', (_req, res) => res.json({
+    name: 'MealPass API', status: 'running',
+    try: ['/kitchens', '/plans', '/kitchens/k_annapurna/menu', '/health'],
+    docs: 'See docs/API.md for every endpoint',
+  }));
   app.get('/health', (_req, res) => res.json({ ok: true }));
   app.get('/kitchens', (_req, res) => res.json(getKitchens()));
 
