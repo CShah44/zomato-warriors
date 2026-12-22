@@ -80,9 +80,9 @@ export default function App() {
         <div className="app">
           <header className="topbar">
             <div className="topbar-inner">
-              <button className="brand" onClick={() => go('plans')} aria-label="Swiggy MealPass home">
+              <button className="brand" onClick={() => go('plans')} aria-label="GharSe home">
                 <span className="brand-mark" aria-hidden><i /><i /><i /></span>
-                <span className="brand-word">Swiggy <b>MealPass</b></span>
+                <span className="brand-word">GharSe <b>by Swiggy</b></span>
               </button>
 
               <nav className="stepper" aria-label="Steps">
