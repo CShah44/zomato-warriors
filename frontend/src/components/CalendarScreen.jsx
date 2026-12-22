@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowLeft, ArrowRight, Eraser, Pencil, Plus, Sparkles } from 'lucide-react';
 import KitchenPicker from './KitchenPicker.jsx';
-import MealPass from './MealPass.jsx';
+import GharSePass from './GharSePass.jsx';
 import { DAY_NAMES, addDays, prettyDate, slotsFor } from '../dates.js';
 import { MEAL_ICON, MEAL_LABEL, TYPE_META, inr } from '../constants.js';
 import { ActionBar, AnimatedNumber, ScreenHeader, ease, springSoft } from './ui.jsx';
@@ -115,7 +115,7 @@ export default function CalendarScreen({ plan, weekStart, kitchens, stamps, assi
         </div>
 
         <aside className="pass-aside">
-          <MealPass plan={plan} weekStart={weekStart} stamps={stamps} />
+          <GharSePass plan={plan} weekStart={weekStart} stamps={stamps} />
           <div className="variety card">
             <div className="variety-head">
               <span className="eyebrow">Variety this week</span>

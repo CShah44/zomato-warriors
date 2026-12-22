@@ -3,7 +3,7 @@ import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import { Bike, CalendarDays, Check, ChefHat, Clock3, CreditCard, Ticket } from 'lucide-react';
 import { api, setDemoNow } from './api.js';
 import { upcomingMonday } from './dates.js';
-import { ToastProvider, ease, spring } from './components/ui.jsx';
+import { BrandMark, ToastProvider, Wordmark, ease, spring } from './components/ui.jsx';
 import PlansScreen from './components/PlansScreen.jsx';
 import KitchensScreen from './components/KitchensScreen.jsx';
 import CalendarScreen from './components/CalendarScreen.jsx';
@@ -80,9 +80,9 @@ export default function App() {
         <div className="app">
           <header className="topbar">
             <div className="topbar-inner">
-              <button className="brand" onClick={() => go('plans')} aria-label="Swiggy MealPass home">
-                <span className="brand-mark" aria-hidden><i /><i /><i /></span>
-                <span className="brand-word">Swiggy <b>MealPass</b></span>
+              <button className="brand" onClick={() => go('plans')} aria-label="GharSe by Swiggy, home">
+                <BrandMark />
+                <Wordmark />
               </button>
 
               <nav className="stepper" aria-label="Steps">

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MealPass — design tokens
+   GharSe by Swiggy — design tokens
    Warm paper canvas, Swiggy saffron as the single accent, steel-tiffin ink.
    Kitchen kinds each get a tone (tint / ink / solid) used everywhere.
    ========================================================================== */
@@ -100,12 +100,21 @@ main { max-width: 1160px; margin: 0 auto; padding: 36px 28px 140px; }
 }
 .topbar-inner { max-width: 1160px; margin: 0 auto; padding: 12px 28px; display: flex; align-items: center; gap: 24px; }
 .brand { display: flex; align-items: center; gap: 10px; border: 0; background: none; padding: 4px; margin-left: -4px; border-radius: 10px; }
-.brand-mark { width: 32px; height: 32px; border-radius: 10px; background: var(--saffron); display: grid; align-content: center; gap: 2.5px; padding: 0 8px; box-shadow: 0 4px 12px -2px var(--saffron-glow); transition: transform 0.3s var(--ease-out); }
-.brand-mark i { display: block; height: 5px; border-radius: 3px; background: #fff; }
-.brand-mark i:nth-child(2) { opacity: 0.85; } .brand-mark i:nth-child(3) { opacity: 0.7; }
+.brand-mark { display: block; flex: none; border-radius: 10px; box-shadow: 0 4px 12px -2px var(--saffron-glow); transition: transform 0.3s var(--ease-out); }
 .brand:hover .brand-mark { transform: rotate(-8deg) scale(1.05); }
-.brand-word { font-family: var(--font-display); font-size: 18px; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap; }
-.brand-word b { font-weight: 800; color: var(--saffron-deep); }
+
+/* Wordmark: "GharSe" is the product; "by Swiggy" is a separate, quieter endorsement. */
+.wordmark { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; line-height: 1; }
+.wm-name { font-family: var(--font-display); font-weight: 800; font-size: 22px; letter-spacing: -0.04em; font-variation-settings: 'opsz' 96; color: var(--ink); }
+.wm-se { color: var(--saffron-deep); }
+.wm-by { display: inline-flex; align-items: baseline; gap: 3px; padding-left: 10px; border-left: 1.5px solid var(--rule-strong); font-family: var(--font-body); font-size: 11.5px; font-weight: 500; color: var(--ink-3); letter-spacing: 0.01em; }
+.wm-by b { font-weight: 700; color: var(--saffron-deep); letter-spacing: -0.01em; }
+.wordmark-dark .wm-name { color: var(--pass-ink); }
+.wordmark-dark .wm-se, .wordmark-dark .wm-by b { color: var(--saffron); }
+.wordmark-dark .wm-by { color: var(--pass-dim); border-left-color: rgba(255, 255, 255, 0.18); }
+.wordmark-sm { gap: 8px; }
+.wordmark-sm .wm-name { font-size: 17px; }
+.wordmark-sm .wm-by { font-size: 10.5px; padding-left: 8px; }
 
 .stepper { flex: 1; display: flex; justify-content: center; gap: 2px; }
 .step-btn { position: relative; display: flex; align-items: center; gap: 7px; border: 0; background: none; padding: 8px 14px 8px 10px; border-radius: 999px; font-weight: 600; font-size: 14px; color: var(--ink-3); transition: color 0.2s; white-space: nowrap; }
@@ -215,9 +224,6 @@ h1 { font-size: clamp(34px, 4.6vw, 50px); line-height: 1.02; font-weight: 700; l
 .pass-glare { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; }
 .pass-top { display: flex; justify-content: space-between; align-items: center; }
 .pass-brand { display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 14px; letter-spacing: -0.01em; }
-.pass-brand b { color: var(--saffron); font-weight: 700; }
-.pass-logo { width: 22px; height: 22px; border-radius: 7px; background: var(--saffron); display: grid; align-content: center; gap: 2px; padding: 0 5px; }
-.pass-logo i { height: 3.5px; border-radius: 2px; background: #fff; }
 .pass-code { color: var(--pass-dim); font-size: 11px; letter-spacing: 0.1em; padding: 3px 7px; border-radius: 6px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); }
 .pass-plan { margin-top: 26px; min-height: 92px; }
 .pass-plan-name { font-family: var(--font-display); font-size: 21px; font-weight: 600; letter-spacing: -0.02em; }
@@ -528,7 +534,7 @@ mark { background: linear-gradient(to top, rgba(252, 128, 25, 0.28) 45%, transpa
   .rate { flex-wrap: wrap; }
 }
 @media (max-width: 480px) {
-  .brand-word { display: none; }
+  .topbar .wm-by { display: none; }
   .seg-lg .seg-item { min-width: 0; flex: 1; }
   .seg-lg { display: flex; }
   .cal { grid-template-columns: 56px repeat(var(--cols, 2), minmax(0, 1fr)); }

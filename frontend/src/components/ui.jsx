@@ -129,3 +129,24 @@ export function Confetti({ count = 70 }) {
     </div>
   );
 }
+
+/* ---------- Brand: GharSe mark + wordmark with a separate "by Swiggy" ---------- */
+export function BrandMark({ size = 32 }) {
+  return (
+    <svg className="brand-mark" width={size} height={size} viewBox="0 0 32 32" aria-hidden>
+      <rect width="32" height="32" rx="10" fill="#fc8019" />
+      <path d="M8.5 14.5 16 8l7.5 6.5" fill="none" stroke="#fff" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="10" y="16.5" width="12" height="3.4" rx="1.7" fill="#fff" />
+      <rect x="10" y="21.6" width="12" height="3.4" rx="1.7" fill="#fff" opacity=".75" />
+    </svg>
+  );
+}
+
+export function Wordmark({ tone = 'light', size = 'md' }) {
+  return (
+    <span className={`wordmark wordmark-${tone} wordmark-${size}`}>
+      <span className="wm-name">Ghar<span className="wm-se">Se</span></span>
+      <span className="wm-by">by <b>Swiggy</b></span>
+    </span>
+  );
+}

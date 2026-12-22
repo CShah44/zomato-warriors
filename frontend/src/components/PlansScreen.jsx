@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { motion } from 'motion/react';
 import { ArrowRight, Check } from 'lucide-react';
 import { MEAL_ICON, MEAL_TEXT, inr, perMeal } from '../constants.js';
-import MealPass from './MealPass.jsx';
+import GharSePass from './GharSePass.jsx';
 import { ActionBar, AnimatedNumber, ScreenHeader, Segmented, ease, spring } from './ui.jsx';
 
 const MEAL_BLURB = {
@@ -30,8 +30,8 @@ export default function PlansScreen({ plans, planId, onSelect, onNext, weekStart
     <section className="screen">
       <div className="split-layout">
         <div>
-          <ScreenHeader eyebrow="Step 1 · Your pass" title={<>One pass.<br /><span className="hl">A different kitchen</span> every day.</>}>
-            Pay once a month. Mix the tiffin aunty, your hostel mess and that biryani place, day by day.
+          <ScreenHeader eyebrow="Step 1 · Your plan" title={<>Ghar ka khana.<br /><span className="hl">A different kitchen</span> every day.</>}>
+            Home-style meals from the tiffin aunty, your hostel mess and that biryani place. One monthly plan, a different kitchen each day.
           </ScreenHeader>
 
           <div className="field-label">How many days a week?</div>
@@ -85,7 +85,7 @@ export default function PlansScreen({ plans, planId, onSelect, onNext, weekStart
         </div>
 
         <aside className="pass-aside">
-          <MealPass plan={selected} weekStart={weekStart} stamps={stamps} />
+          <GharSePass plan={selected} weekStart={weekStart} stamps={stamps} />
           <p className="pass-caption">{selected ? 'Your pass updates as you plan the week.' : 'Pick a plan to issue your pass.'}</p>
         </aside>
       </div>
