@@ -5,6 +5,7 @@ import { DAY_NAMES, prettyDate, slotsFor } from '../dates.js';
 import { MEAL_ICON, MEAL_TEXT, TYPE_META, inr } from '../constants.js';
 import { api } from '../api.js';
 import GharSePass from './GharSePass.jsx';
+import { Hint } from './Onboarding.jsx';
 import { ActionBar, AnimatedNumber, Confetti, ScreenHeader, Spinner, ease, springSoft, useToast } from './ui.jsx';
 
 const dayName = (date) => DAY_NAMES[(new Date(`${date}T00:00:00Z`).getUTCDay() + 6) % 7];
@@ -37,6 +38,10 @@ export default function CheckoutScreen({ plan, weekStart, kitchens, stamps, assi
       <ScreenHeader eyebrow="Step 4 · Checkout" title={<>One payment, <span className="hl">{shares.length} kitchens</span></>}>
         You pay Swiggy once. Swiggy splits it and pays each kitchen for the meals it cooks.
       </ScreenHeader>
+
+      <Hint id="checkout" title="Almost there">
+        Check your week on the left. The bar shows how your one payment is shared between kitchens. No real money is taken.
+      </Hint>
 
       <div className="checkout">
         <motion.div className="receipt" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, ease }}>

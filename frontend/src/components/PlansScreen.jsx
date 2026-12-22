@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { ArrowRight, Check } from 'lucide-react';
+import { ArrowRight, Check, ChefHat } from 'lucide-react';
+import { Hint } from './Onboarding.jsx';
 import { MEAL_ICON, MEAL_TEXT, inr, perMeal } from '../constants.js';
 import GharSePass from './GharSePass.jsx';
 import { ActionBar, AnimatedNumber, ScreenHeader, Segmented, ease, spring } from './ui.jsx';
@@ -12,7 +13,7 @@ const MEAL_BLURB = {
 };
 const MEAL_GLYPH = { lunch: MEAL_ICON.lunch, dinner: MEAL_ICON.dinner, both: `${MEAL_ICON.lunch}${MEAL_ICON.dinner}` };
 
-export default function PlansScreen({ plans, planId, onSelect, onNext, weekStart, stamps }) {
+export default function PlansScreen({ plans, planId, onSelect, onNext, onBrowse, weekStart, stamps }) {
   const selected = plans.find((p) => p.id === planId);
   const [days, setDays] = useState(selected?.daysPerWeek ?? 5);
   const group = plans.filter((p) => p.daysPerWeek === days);
@@ -34,6 +35,10 @@ export default function PlansScreen({ plans, planId, onSelect, onNext, weekStart
             Home-style meals from the tiffin aunty, your hostel mess and that biryani place. One monthly plan, a different kitchen each day.
           </ScreenHeader>
 
+          <Hint id="plans" title="Start here">
+            Choose 5 or 7 days, then tap a meal plan below. Your pass on the right fills in as you go.
+          </Hint>
+
           <div className="field-label">How many days a week?</div>
           <Segmented
             id="days"
@@ -44,7 +49,7 @@ export default function PlansScreen({ plans, planId, onSelect, onNext, weekStart
           />
 
           <div className="field-label">Which meals?</div>
-          <div className="plan-grid" role="radiogroup">
+          <div className={`plan-grid ${selected ? '' : 'nudge'}`} role="radiogroup">
             {group.map((p, i) => {
               const on = p.id === planId;
               return (
@@ -77,6 +82,10 @@ export default function PlansScreen({ plans, planId, onSelect, onNext, weekStart
             })}
           </div>
 
+          <button type="button" className="browse-link" onClick={onBrowse}>
+            <ChefHat size={16} /> Not sure yet? <b>Browse the kitchens first</b> <ArrowRight size={14} className="btn-arrow" />
+          </button>
+
           <ul className="perks">
             <li><span>🔁</span>Swap any meal until the morning cutoff</li>
             <li><span>💳</span>One payment, split across kitchens by Swiggy</li>
@@ -96,7 +105,7 @@ export default function PlansScreen({ plans, planId, onSelect, onNext, weekStart
             ? <><b>{selected.daysPerWeek} days · {MEAL_TEXT[selected.meals]}</b><span className="muted">{inr(selected.pricePerMonth)} a month</span></>
             : <span className="muted">Choose a plan to continue</span>}
         </div>
-        <button className="btn btn-primary" disabled={!selected} onClick={onNext}>
+        <button className="btn btn-primary" onClick={onNext}>
           Browse kitchens <ArrowRight size={18} className="btn-arrow" />
         </button>
       </ActionBar>

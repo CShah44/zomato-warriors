@@ -6,6 +6,7 @@ import GharSePass from './GharSePass.jsx';
 import { DAY_NAMES, addDays, prettyDate, slotsFor } from '../dates.js';
 import { MEAL_ICON, MEAL_LABEL, TYPE_META, inr } from '../constants.js';
 import { ActionBar, AnimatedNumber, ScreenHeader, ease, springSoft } from './ui.jsx';
+import { Hint } from './Onboarding.jsx';
 
 const key = (date, meal) => `${date}|${meal}`;
 const dayName = (date) => DAY_NAMES[(new Date(`${date}T00:00:00Z`).getUTCDay() + 6) % 7];
@@ -47,6 +48,10 @@ export default function CalendarScreen({ plan, weekStart, kitchens, stamps, assi
           <ScreenHeader eyebrow={`Step 3 · Week of ${prettyDate(weekStart)}`} title={<>Plan your <span className="hl">week</span></>}>
             Pick a kitchen for every meal. Tiffin on Monday, mess on Tuesday, biryani on Friday — it’s your call.
           </ScreenHeader>
+
+          <Hint id="calendar" title="Fill every slot">
+            Tap a slot to choose who cooks that meal, or press <b>Auto-plan</b> for a varied week. Watch your pass collect stamps.
+          </Hint>
 
           <div className="toolbar">
             <div className="progress-pill">
