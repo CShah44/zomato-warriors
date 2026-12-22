@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion, useSpring, useTransform } from 'motion/react';
-import { Check, CircleAlert, X } from 'lucide-react';
+import { Check, CircleAlert, Info, X } from 'lucide-react';
 
 export const ease = [0.23, 1, 0.32, 1];
 export const spring = { type: 'spring', stiffness: 420, damping: 32 };
@@ -87,7 +87,7 @@ export function ToastProvider({ children }) {
               exit={{ opacity: 0, scale: 0.96, transition: { duration: 0.15 } }}
               transition={spring}
             >
-              <span className="toast-icon">{t.type === 'error' ? <CircleAlert size={16} /> : <Check size={16} strokeWidth={3} />}</span>
+              <span className="toast-icon">{t.type === 'error' ? <CircleAlert size={16} /> : t.type === 'info' ? <Info size={16} /> : <Check size={16} strokeWidth={3} />}</span>
               <span>{t.text}</span>
               <button className="toast-x" onClick={() => dismiss(t.id)} aria-label="Dismiss"><X size={14} /></button>
             </motion.div>
@@ -127,5 +127,46 @@ export function Confetti({ count = 70 }) {
         />
       ))}
     </div>
+  );
+}
+
+/* ---------- Brand: GharSe mark + wordmark with a separate "by Swiggy" ---------- */
+// GharSe mark: a home with a steaming bowl inside ("ghar se" = from home).
+const HOUSE = 'M16 6.2 25.6 13.6Q26.2 14.1 26.2 14.9V24.2Q26.2 26 24.4 26H7.6Q5.8 26 5.8 24.2V14.9Q5.8 14.1 6.4 13.6Z';
+const BOWL = 'M10.2 18.2H21.8Q21.8 23.4 16 23.4Q10.2 23.4 10.2 18.2Z';
+const STEAM = ['M14 16.6q-1.1-1.1 0-2.2t0-2.2', 'M18 16.6q-1.1-1.1 0-2.2t0-2.2'];
+
+export function BrandMark({ size = 32, animated = false }) {
+  if (!animated) {
+    return (
+      <svg className="brand-mark" width={size} height={size} viewBox="0 0 32 32" aria-hidden>
+        <rect width="32" height="32" rx="10" fill="#fc8019" />
+        <path d={HOUSE} fill="#fff" />
+        <path d={BOWL} fill="#fc8019" />
+        {STEAM.map((d) => <path key={d} d={d} fill="none" stroke="#fc8019" strokeWidth="1.5" strokeLinecap="round" />)}
+      </svg>
+    );
+  }
+  return (
+    <svg className="brand-mark" width={size} height={size} viewBox="0 0 32 32" aria-hidden>
+      <motion.rect width="32" height="32" rx="10" fill="#fc8019" initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} style={{ originX: '50%', originY: '50%' }} transition={{ type: 'spring', stiffness: 260, damping: 18 }} />
+      <motion.path d={HOUSE} fill="#fff" stroke="#fff" strokeWidth="0.6" strokeLinejoin="round" initial={{ pathLength: 0, fillOpacity: 0 }} animate={{ pathLength: 1, fillOpacity: 1 }} transition={{ pathLength: { duration: 0.6, delay: 0.2, ease }, fillOpacity: { duration: 0.3, delay: 0.65 } }} />
+      <motion.path d={BOWL} fill="#fc8019" initial={{ scale: 0, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} style={{ originX: '50%', originY: '50%' }} transition={{ type: 'spring', stiffness: 400, damping: 16, delay: 0.85 }} />
+      {STEAM.map((d, i) => (
+        <motion.path key={d} d={d} fill="none" stroke="#fc8019" strokeWidth="1.5" strokeLinecap="round"
+          initial={{ pathLength: 0, opacity: 0, y: 1 }}
+          animate={{ pathLength: [0, 1, 1], opacity: [0, 1, 0], y: [1, 0, -1.5] }}
+          transition={{ duration: 1.6, delay: 1.05 + i * 0.25, repeat: Infinity, repeatDelay: 0.2, ease: 'easeOut' }} />
+      ))}
+    </svg>
+  );
+}
+
+export function Wordmark({ tone = 'light', size = 'md' }) {
+  return (
+    <span className={`wordmark wordmark-${tone} wordmark-${size}`}>
+      <span className="wm-name">Ghar<span className="wm-se">Se</span></span>
+      <span className="wm-by">by <b>Swiggy</b></span>
+    </span>
   );
 }

@@ -4,7 +4,8 @@ import { ArrowLeft, ArrowRight, Lock, ShieldCheck } from 'lucide-react';
 import { DAY_NAMES, prettyDate, slotsFor } from '../dates.js';
 import { MEAL_ICON, MEAL_TEXT, TYPE_META, inr } from '../constants.js';
 import { api } from '../api.js';
-import MealPass from './MealPass.jsx';
+import GharSePass from './GharSePass.jsx';
+import { Hint } from './Onboarding.jsx';
 import { ActionBar, AnimatedNumber, Confetti, ScreenHeader, Spinner, ease, springSoft, useToast } from './ui.jsx';
 
 const dayName = (date) => DAY_NAMES[(new Date(`${date}T00:00:00Z`).getUTCDay() + 6) % 7];
@@ -38,6 +39,10 @@ export default function CheckoutScreen({ plan, weekStart, kitchens, stamps, assi
         You pay Swiggy once. Swiggy splits it and pays each kitchen for the meals it cooks.
       </ScreenHeader>
 
+      <Hint id="checkout" title="Almost there">
+        Check your week on the left. The bar shows how your one payment is shared between kitchens. No real money is taken.
+      </Hint>
+
       <div className="checkout">
         <motion.div className="receipt" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, ease }}>
           <div className="receipt-head">
@@ -70,7 +75,7 @@ export default function CheckoutScreen({ plan, weekStart, kitchens, stamps, assi
           <div className="pay-line">
             <div>
               <div className="pay-plan">{plan.daysPerWeek} days · {MEAL_TEXT[plan.meals]}</div>
-              <div className="muted small">Monthly MealPass · renews every 30 days</div>
+              <div className="muted small">Monthly GharSe plan · renews every 30 days</div>
             </div>
             <b className="tnum">{inr(plan.pricePerMonth)}</b>
           </div>
@@ -126,9 +131,9 @@ export default function CheckoutScreen({ plan, weekStart, kitchens, stamps, assi
             <Confetti />
             <motion.div className="success-inner" initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ ...springSoft, delay: 0.1 }}>
               <motion.div className="success-pass" initial={{ y: -60, rotate: -6, scale: 0.9 }} animate={{ y: 0, rotate: -2, scale: 1 }} transition={{ type: 'spring', stiffness: 160, damping: 14, delay: 0.15 }}>
-                <MealPass plan={plan} weekStart={weekStart} stamps={stamps} status="ACTIVE" />
+                <GharSePass plan={plan} weekStart={weekStart} stamps={stamps} status="ACTIVE" />
               </motion.div>
-              <h2>Your MealPass is live 🎉</h2>
+              <h2>You’re on GharSe 🎉</h2>
               <p className="muted">{slots.length} meals from {shares.length} kitchens, all set for the week of {prettyDate(weekStart)}.</p>
               <motion.button className="btn btn-primary btn-xl" onClick={onPaid} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }} autoFocus>
                 See today’s meals <ArrowRight size={18} className="btn-arrow" />

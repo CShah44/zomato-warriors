@@ -1,15 +1,15 @@
 import { AnimatePresence, motion, useMotionValue, useSpring, useTransform } from 'motion/react';
 import { DAY_NAMES, addDays, prettyDate } from '../dates.js';
 import { MEAL_TEXT, TYPE_META, inr, passCode, perMeal } from '../constants.js';
-import { AnimatedNumber, springSoft } from './ui.jsx';
+import { AnimatedNumber, BrandMark, Wordmark, springSoft } from './ui.jsx';
 
 /**
- * The MealPass: a physical-feeling pass that follows the user through the flow.
+ * The GharSe pass: a physical-feeling pass that follows the user through the flow.
  * - plan: selected plan or null (shows a blank pass)
  * - stamps: { "<date>|<meal>": kitchen } for filled slots
  * - today: date string to highlight (Today screen)
  */
-export default function MealPass({ plan, weekStart, stamps = {}, today, tilt = true, status, compact }) {
+export default function GharSePass({ plan, weekStart, stamps = {}, today, tilt = true, status, compact }) {
   const mx = useMotionValue(0);
   const my = useMotionValue(0);
   const rx = useSpring(useTransform(my, [-0.5, 0.5], [5, -5]), { stiffness: 200, damping: 20 });
@@ -38,8 +38,8 @@ export default function MealPass({ plan, weekStart, stamps = {}, today, tilt = t
           <motion.div className="pass-glare" style={{ background: glare }} />
           <div className="pass-top">
             <div className="pass-brand">
-              <span className="pass-logo" aria-hidden><i /><i /><i /></span>
-              <span>Swiggy <b>MealPass</b></span>
+              <BrandMark size={24} />
+              <Wordmark tone="dark" size="sm" />
             </div>
             <span className="pass-code mono">{code}</span>
           </div>

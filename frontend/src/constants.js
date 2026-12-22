@@ -14,9 +14,9 @@ export const inr = (n) => `₹${Number(n).toLocaleString('en-IN')}`;
 export const mealsPerMonth = (plan) => plan.daysPerWeek * (plan.meals === 'both' ? 2 : 1) * (30 / 7);
 export const perMeal = (plan) => Math.round(plan.pricePerMonth / mealsPerMonth(plan));
 
-// Stable short pass code from a string, e.g. "MP-4F2A".
+// Stable short pass code from a string, e.g. "GS-4F2A".
 export const passCode = (seed) => {
   let h = 2166136261;
   for (const c of String(seed)) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
-  return `MP-${(h >>> 0).toString(16).slice(0, 4).toUpperCase()}`;
+  return `GS-${(h >>> 0).toString(16).slice(0, 4).toUpperCase()}`;
 };

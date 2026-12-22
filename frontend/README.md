@@ -1,4 +1,4 @@
-# MealPass frontend (React + Vite)
+# GharSe by Swiggy: frontend (React + Vite)
 
 ```bash
 cd frontend

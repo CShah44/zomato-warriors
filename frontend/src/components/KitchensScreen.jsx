@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { ArrowLeft, ArrowRight, Search, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Search, Ticket, X } from 'lucide-react';
+import { Hint } from './Onboarding.jsx';
 import { api } from '../api.js';
 import KitchenCard from './KitchenCard.jsx';
 import MenuModal from './MenuModal.jsx';
 import { TYPE_META } from '../constants.js';
 import { ActionBar, AnimatedNumber, ScreenHeader, Segmented, spring } from './ui.jsx';
 
-export default function KitchensScreen({ kitchens, onBack, onNext }) {
+export default function KitchensScreen({ kitchens, plan, onBack, onNext }) {
   const [type, setType] = useState('all');
   const [sort, setSort] = useState('distance');
   const [menuFor, setMenuFor] = useState(null);
@@ -78,6 +79,18 @@ export default function KitchensScreen({ kitchens, onBack, onNext }) {
         Tiffin centres, messes and caterers now sit next to restaurants. Tap any kitchen to see its weekly menu.
       </ScreenHeader>
 
+      {plan ? (
+        <Hint id="kitchens" title="Have a look around">
+          Tap any kitchen to see its weekly menu. Search finds dishes too. When you’re ready, plan your week.
+        </Hint>
+      ) : (
+        <motion.div className="browse-banner" initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3, ease: [0.23, 1, 0.32, 1] }}>
+          <span className="bb-ico"><Ticket size={18} /></span>
+          <div><b>Just browsing?</b> Look around freely. Pick a plan when you’re ready to fill your week.</div>
+          <button className="btn btn-primary btn-sm" onClick={onBack}>Pick a plan</button>
+        </motion.div>
+      )}
+
       <div className="toolbar">
         <label className="search search-lg">
           <Search size={18} />
@@ -147,7 +160,7 @@ export default function KitchensScreen({ kitchens, onBack, onNext }) {
 
       <ActionBar>
         <button className="btn btn-ghost" onClick={onBack}><ArrowLeft size={18} /> Plans</button>
-        <button className="btn btn-primary" onClick={onNext}>Plan my week <ArrowRight size={18} className="btn-arrow" /></button>
+        <button className="btn btn-primary" onClick={onNext}>{plan ? 'Plan my week' : 'Pick a plan'} <ArrowRight size={18} className="btn-arrow" /></button>
       </ActionBar>
     </section>
   );

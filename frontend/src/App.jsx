@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'motion/react';
-import { Bike, CalendarDays, Check, ChefHat, Clock3, CreditCard, Ticket } from 'lucide-react';
+import { Bike, CalendarDays, Check, ChefHat, CircleHelp, Clock3, CreditCard, Lock, Ticket } from 'lucide-react';
 import { api, setDemoNow } from './api.js';
 import { upcomingMonday } from './dates.js';
-import { ToastProvider, ease, spring } from './components/ui.jsx';
+import { BrandMark, ToastProvider, Wordmark, ease, spring, useToast } from './components/ui.jsx';
+import { Splash, TipsProvider, Tour, useTips } from './components/Onboarding.jsx';
 import PlansScreen from './components/PlansScreen.jsx';
 import KitchensScreen from './components/KitchensScreen.jsx';
 import CalendarScreen from './components/CalendarScreen.jsx';
@@ -18,7 +19,24 @@ const STEPS = [
   { id: 'today', label: 'Today', icon: Bike },
 ];
 
+const SPLASH_MS = 2400;
+
 export default function App() {
+  return (
+    <MotionConfig reducedMotion="user">
+      <ToastProvider>
+        <TipsProvider>
+          <Shell />
+        </TipsProvider>
+      </ToastProvider>
+    </MotionConfig>
+  );
+}
+
+function Shell() {
+  const toast = useToast();
+  const { seen, setTourOpen, replay } = useTips();
+  const [splashDone, setSplashDone] = useState(false);
   const [step, setStep] = useState('plans');
   const [plans, setPlans] = useState([]);
   const [kitchens, setKitchens] = useState([]);
@@ -45,6 +63,17 @@ export default function App() {
   };
   useEffect(load, []);
 
+  // Splash stays up for its animation (and until data arrives), then hands over to the tour on a first visit.
+  const loaded = plans.length > 0 || Boolean(error);
+  const [minTimePassed, setMinTimePassed] = useState(false);
+  useEffect(() => { const t = setTimeout(() => setMinTimePassed(true), SPLASH_MS); return () => clearTimeout(t); }, []);
+  useEffect(() => {
+    if (!splashDone && loaded && minTimePassed) {
+      setSplashDone(true);
+      if (!seen.tour && !error) setTimeout(() => setTourOpen(true), 450);
+    }
+  }, [loaded, minTimePassed, splashDone]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const plan = plans.find((p) => p.id === planId);
   const byId = useMemo(() => Object.fromEntries(kitchens.map((k) => [k.id, k])), [kitchens]);
   const stamps = useMemo(() => {
@@ -53,7 +82,8 @@ export default function App() {
     return out;
   }, [assignments, byId]);
 
-  const canGo = (s) => s === 'plans' || (['kitchens', 'calendar', 'checkout'].includes(s) && plan) || (s === 'today' && subscribed);
+  const canGo = (s) => s === 'plans' || s === 'kitchens' || (['calendar', 'checkout'].includes(s) && plan) || (s === 'today' && subscribed);
+  const lockedReason = (s) => (s === 'today' ? 'Today unlocks once your plan is paid for.' : 'Pick a plan first — then you can plan your week.');
   const pick = (id) => {
     const next = plans.find((p) => p.id === id);
     // Keep assignments that still fit the new plan.
@@ -75,29 +105,27 @@ export default function App() {
   const common = { plan, weekStart, kitchens, stamps };
 
   return (
-    <MotionConfig reducedMotion="user">
-      <ToastProvider>
         <div className="app">
           <header className="topbar">
             <div className="topbar-inner">
-              <button className="brand" onClick={() => go('plans')} aria-label="GharSe home">
-                <span className="brand-mark" aria-hidden><i /><i /><i /></span>
-                <span className="brand-word">GharSe <b>by Swiggy</b></span>
+              <button className="brand" onClick={() => go('plans')} aria-label="GharSe by Swiggy, home">
+                <BrandMark />
+                <Wordmark />
               </button>
 
               <nav className="stepper" aria-label="Steps">
                 {STEPS.map((s, i) => {
                   const on = s.id === step;
-                  const done = i < idx || (subscribed && i < 4);
+                  const done = s.id === 'plans' ? Boolean(plan) && !on : i < idx || (subscribed && i < 4);
                   const Icon = s.icon;
                   return (
-                    <button key={s.id} className={`step-btn ${on ? 'on' : ''} ${done ? 'done' : ''}`} disabled={!canGo(s.id)} onClick={() => go(s.id)} aria-current={on ? 'step' : undefined}>
+                    <button key={s.id} className={`step-btn ${on ? 'on' : ''} ${done ? 'done' : ''}`} aria-disabled={!canGo(s.id)} onClick={() => (canGo(s.id) ? go(s.id) : toast({ type: 'info', text: lockedReason(s.id) }))} aria-current={on ? 'step' : undefined} title={canGo(s.id) ? undefined : lockedReason(s.id)}>
                       {on && <motion.span layoutId="step-pill" className="step-pill" transition={spring} />}
                       <span className="step-ico">
                         <AnimatePresence mode="popLayout" initial={false}>
                           {done && !on
                             ? <motion.span key="c" initial={{ scale: 0, rotate: -90 }} animate={{ scale: 1, rotate: 0 }} exit={{ scale: 0 }} transition={spring}><Check size={14} strokeWidth={3} /></motion.span>
-                            : <motion.span key="i" initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.6, opacity: 0 }}><Icon size={15} strokeWidth={2.2} /></motion.span>}
+                            : <motion.span key={canGo(s.id) ? 'i' : 'l'} initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.6, opacity: 0 }}>{canGo(s.id) ? <Icon size={15} strokeWidth={2.2} /> : <Lock size={13} strokeWidth={2.4} />}</motion.span>}
                         </AnimatePresence>
                       </span>
                       <span className="step-label">{s.label}</span>
@@ -114,6 +142,7 @@ export default function App() {
                   {Object.entries(clocks).map(([k, [label]]) => <option key={k} value={k}>{label}</option>)}
                 </select>
               </label>
+              <button className="icon-btn help-btn" onClick={replay} aria-label="How GharSe works" title="How GharSe works"><CircleHelp size={18} /></button>
             </div>
           </header>
 
@@ -142,8 +171,8 @@ export default function App() {
                   exit="exit"
                   transition={{ duration: 0.3, ease }}
                 >
-                  {step === 'plans' && <PlansScreen {...common} plans={plans} planId={planId} onSelect={pick} onNext={() => go('kitchens')} />}
-                  {plan && step === 'kitchens' && <KitchensScreen kitchens={kitchens} onBack={() => go('plans')} onNext={() => go('calendar')} />}
+                  {step === 'plans' && <PlansScreen {...common} plans={plans} planId={planId} onSelect={pick} onNext={() => go('kitchens')} onBrowse={() => go('kitchens')} />}
+                  {step === 'kitchens' && <KitchensScreen kitchens={kitchens} plan={plan} onBack={() => go('plans')} onNext={() => go(plan ? 'calendar' : 'plans')} />}
                   {plan && step === 'calendar' && <CalendarScreen {...common} assignments={assignments} setAssignments={setAssignments} onBack={() => go('kitchens')} onNext={() => go('checkout')} />}
                   {plan && step === 'checkout' && <CheckoutScreen {...common} assignments={assignments} onBack={() => go('calendar')} onPaid={() => { setSubscribed(true); go('today'); }} />}
                   {step === 'today' && subscribed && <TodayScreen {...common} clockKey={clock} demoIso={clocks[clock][1]} />}
@@ -151,9 +180,9 @@ export default function App() {
               </AnimatePresence>
             )}
           </main>
+          <Tour />
+          <AnimatePresence>{!splashDone && <Splash key="splash" />}</AnimatePresence>
         </div>
-      </ToastProvider>
-    </MotionConfig>
   );
 }
 

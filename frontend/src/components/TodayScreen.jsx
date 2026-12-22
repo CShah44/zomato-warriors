@@ -2,7 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowLeftRight, ChefHat, Lock, MapPin, PackageCheck, ShoppingBag, Star } from 'lucide-react';
 import KitchenPicker from './KitchenPicker.jsx';
-import MealPass from './MealPass.jsx';
+import GharSePass from './GharSePass.jsx';
+import { Hint } from './Onboarding.jsx';
 import { api } from '../api.js';
 import { MEAL_ICON, MEAL_LABEL, TYPE_META } from '../constants.js';
 import { DAY_NAMES, prettyDate, prettyTime } from '../dates.js';
@@ -85,6 +86,10 @@ export default function TodayScreen({ kitchens, clockKey, demoIso, plan, weekSta
             Swap a meal until the morning cutoff. After that, the kitchen starts cooking.
           </ScreenHeader>
 
+          <Hint id="today" title="Try the demo clock">
+            Swap a kitchen or place today’s order. Use the <b>Demo clock</b> at the top to jump past the lunch cutoff and see swaps lock.
+          </Hint>
+
           {!today && <div className="sk sk-meal" />}
           {today && today.meals.length === 0 && (
             <div className="state-card">
@@ -102,7 +107,7 @@ export default function TodayScreen({ kitchens, clockKey, demoIso, plan, weekSta
         </div>
 
         <aside className="pass-aside">
-          <MealPass plan={plan} weekStart={weekStart} stamps={liveStamps} today={today?.date} status="ACTIVE" />
+          <GharSePass plan={plan} weekStart={weekStart} stamps={liveStamps} today={today?.date} status="ACTIVE" />
           <p className="pass-caption">Today’s column is highlighted on your pass.</p>
         </aside>
       </div>
